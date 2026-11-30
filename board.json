@@ -1,0 +1,19 @@
+{
+  "title": "Alvira",
+  "lead": "What we are working on now: software for solar power, public healthcare and everyday work with AI in Argentina.",
+  "columns": [
+    {"name": "Building", "cards": [
+      {"name": "HubbaHub", "text": "Mac and iPhone apps for running a team of AI agents from one chat."},
+      {"name": "Alvira S.A.S.", "text": "Company registration filed with IGJ in Buenos Aires, fee paid. Waiting for the registry number and CUIT."}
+    ]},
+    {"name": "Pilot", "cards": [
+      {"name": "Camera AI", "text": "Watches home security cameras and writes a plain feed of what happened. Running at the first house."},
+      {"name": "Finda", "url": "https://finda-capital.com/", "text": "Proactive AI for wealth advisers: investor onboarding, files, recommendations and tasks in one place."}
+    ]},
+    {"name": "Live", "cards": [
+      {"name": "Bruno", "url": "https://usabruno.com/", "text": "Solar panels priced house by house, with a branded site for each installer."},
+      {"name": "Human Rounds", "url": "https://humanrounds.org/", "text": "Appointments for public hospitals and health centers. Running at the Hospital de Pinamar."},
+      {"name": "Lira", "url": "https://lira-voice.app/", "text": "Records meetings and calls, gives advice while you talk, returns the transcript and commitments."}
+    ]}
+  ]
+}
