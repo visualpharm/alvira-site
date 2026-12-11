@@ -1,19 +1,28 @@
 {
   "title": "Alvira",
-  "lead": "What we are working on now: software for solar power, public healthcare and everyday work with AI in Argentina.",
-  "columns": [
-    {"name": "Building", "cards": [
-      {"name": "HubbaHub", "text": "Mac and iPhone apps for running a team of AI agents from one chat."},
-      {"name": "Alvira S.A.S.", "text": "Company registration filed with IGJ in Buenos Aires, fee paid. Waiting for the registry number and CUIT."}
+  "page_title": "Alvira: software para energía solar, salud pública e inteligencia artificial",
+  "lead": "Hacemos software para energía solar, salud pública y trabajo con inteligencia artificial en Argentina.",
+  "groups": [
+    {"name": "En producción", "cards": [
+      {"name": "Bruno", "url": "https://usabruno.com/", "shot": "bruno", "text": "Paneles solares presupuestados casa por casa, con un sitio propio para cada instalador."},
+      {"name": "Human Rounds", "url": "https://humanrounds.org/", "shot": "human-rounds", "text": "Turnos para hospitales públicos y centros de salud. Funciona en el Hospital de Pinamar."},
+      {"name": "Lira", "url": "https://lira-voice.app/", "shot": "lira", "text": "Graba reuniones y llamadas, aconseja mientras hablás y devuelve la transcripción y los compromisos."}
     ]},
-    {"name": "Pilot", "cards": [
-      {"name": "Camera AI", "text": "Watches home security cameras and writes a plain feed of what happened. Running at the first house."},
-      {"name": "Finda", "url": "https://finda-capital.com/", "text": "Proactive AI for wealth advisers: investor onboarding, files, recommendations and tasks in one place."}
-    ]},
-    {"name": "Live", "cards": [
-      {"name": "Bruno", "url": "https://usabruno.com/", "text": "Solar panels priced house by house, with a branded site for each installer."},
-      {"name": "Human Rounds", "url": "https://humanrounds.org/", "text": "Appointments for public hospitals and health centers. Running at the Hospital de Pinamar."},
-      {"name": "Lira", "url": "https://lira-voice.app/", "text": "Records meetings and calls, gives advice while you talk, returns the transcript and commitments."}
+    {"name": "En piloto", "cards": [
+      {"name": "Finda", "url": "https://finda-capital.com/", "shot": "finda", "text": "Inteligencia artificial para asesores patrimoniales: alta de inversores, documentos, recomendaciones y tareas en un solo lugar."},
+      {"name": "Camera AI", "text": "Mira las cámaras de seguridad de una casa y escribe un resumen simple de lo que pasó. Funciona en la primera casa."}
     ]}
-  ]
+  ],
+  "company": {
+    "name": "ALVIRA S.A.S.",
+    "cuit": "30-71971996-8",
+    "registry": "Inspección General de Justicia (IGJ)",
+    "city": "Ciudad Autónoma de Buenos Aires, Argentina"
+  },
+  "contact": {
+    "email": "hola@alvira.com.ar",
+    "whatsapp": "5492254539913",
+    "whatsapp_display": "+54 9 2254 53-9913",
+    "whatsapp_text": "Hola, les escribo desde alvira.com.ar."
+  }
 }
