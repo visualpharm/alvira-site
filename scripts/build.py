@@ -1,4 +1,5 @@
 """Build site/index.html from board.json. Edit board.json, run this, push, scripts/deploy.sh."""
+import hashlib
 import html
 import json
 from pathlib import Path
@@ -10,12 +11,16 @@ e = html.escape
 co, ct = b["company"], b["contact"]
 
 
+def shot_version(slug):
+    return hashlib.sha1((ROOT / "site" / "shots" / f"{slug}.webp").read_bytes()).hexdigest()[:8]
+
+
 def card(c):
     name = e(c["name"])
     if not c.get("url"):
         return f'      <li class="card card-text"><h3>{name}</h3><p>{e(c["text"])}</p></li>'
     shot = (
-        f'<img src="/shots/{e(c["shot"])}.webp" width="960" height="600" loading="lazy" alt="Pantalla de {name}">'
+        f'<img src="/shots/{e(c["shot"])}.webp?v={shot_version(c["shot"])}" width="1280" height="800" loading="lazy" alt="Pantalla de {name}">'
         if c.get("shot") else ""
     )
     return (

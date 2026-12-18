@@ -4,12 +4,12 @@
   "lead": "Hacemos software para energía solar, salud pública y trabajo con inteligencia artificial en Argentina.",
   "groups": [
     {"name": "En producción", "cards": [
-      {"name": "Bruno", "url": "https://usabruno.com/", "shot": "bruno", "text": "Paneles solares presupuestados casa por casa, con un sitio propio para cada instalador."},
-      {"name": "Human Rounds", "url": "https://humanrounds.org/", "shot": "human-rounds", "text": "Turnos para hospitales públicos y centros de salud. Funciona en el Hospital de Pinamar."},
-      {"name": "Lira", "url": "https://lira-voice.app/", "shot": "lira", "text": "Graba reuniones y llamadas, aconseja mientras hablás y devuelve la transcripción y los compromisos."}
+      {"name": "Bruno", "url": "https://usabruno.com/", "shot": "bruno", "shot_url": "https://usabruno.com/samples/solar-study/", "shot_hide": ["#hc-fab"], "text": "Paneles solares presupuestados casa por casa, con un sitio propio para cada instalador."},
+      {"name": "Human Rounds", "url": "https://humanrounds.org/", "shot": "human-rounds", "shot_file": "human-rounds/website/website/hero-prepared-es.jpg", "text": "Turnos para hospitales públicos y centros de salud. Funciona en el Hospital de Pinamar."},
+      {"name": "Lira", "url": "https://lira-voice.app/", "shot": "lira", "shot_file": "lira/public/shots/es/live-advice.webp", "text": "Graba reuniones y llamadas, aconseja mientras hablás y devuelve la transcripción y los compromisos."}
     ]},
     {"name": "En piloto", "cards": [
-      {"name": "Finda", "url": "https://finda-capital.com/", "shot": "finda", "text": "Inteligencia artificial para asesores patrimoniales: alta de inversores, documentos, recomendaciones y tareas en un solo lugar."},
+      {"name": "Finda", "url": "https://finda-capital.com/", "shot": "finda", "shot_url": "https://finda-capital.com/demos", "shot_click": "Tablero de cartera", "text": "Inteligencia artificial para asesores patrimoniales: alta de inversores, documentos, recomendaciones y tareas en un solo lugar."},
       {"name": "Camera AI", "text": "Mira las cámaras de seguridad de una casa y escribe un resumen simple de lo que pasó. Funciona en la primera casa."}
     ]}
   ],

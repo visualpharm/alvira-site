@@ -1,0 +1,26 @@
+{
+  "bruno.webp": {
+    "source": "https://usabruno.com/samples/solar-study/",
+    "window": "16in, 1025x640 CSS px @2x",
+    "hidden": [
+      "#hc-fab"
+    ],
+    "captured": "2026-12-18"
+  },
+  "human-rounds.webp": {
+    "source": "~/projects/human-rounds/website/website/hero-prepared-es.jpg",
+    "size": "1300x849",
+    "captured": "2026-12-18"
+  },
+  "lira.webp": {
+    "source": "~/projects/lira/public/shots/es/live-advice.webp",
+    "size": "2400x1500",
+    "captured": "2026-12-18"
+  },
+  "finda.webp": {
+    "source": "https://finda-capital.com/demos",
+    "window": "16in, 1025x640 CSS px @2x",
+    "clicked": "Tablero de cartera",
+    "captured": "2026-12-18"
+  }
+}
